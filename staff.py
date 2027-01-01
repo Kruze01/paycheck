@@ -1,4 +1,4 @@
-class Employee:
+class Staff:
     def __init__(self, name, id, phone):
         self.__name = name
         self.__id = id
@@ -32,12 +32,12 @@ class Employee:
         return f"Name:\t\t{self.name}\nID:\t\t{self.id}\nPhone no.:\t{self.phone}"
 
 def test():
-    e1 = Employee("employee 1", "E001", "123456")
+    e1 = Staff("employee 1", "E001", "123456")
     print(e1)
 
     print()
 
-    e2 = Employee("employee 2", "E002", "123456")
+    e2 = Staff("employee 2", "E002", "123456")
     print(e2)
 
 test()
